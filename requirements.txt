@@ -1,0 +1,5 @@
+fonttools
+pikepdf
+Pillow
+pypdfium2
+pdfminer.six>=20260107
